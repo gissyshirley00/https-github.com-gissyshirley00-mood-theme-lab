@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>心情换肤台</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app mood-calm">
+      <canvas id="moodCanvas" aria-hidden="true"></canvas>
+
+      <section class="workspace" aria-label="心情主题控制台">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Mood Theme Lab</p>
+            <h1>心情换肤台</h1>
+          </div>
+          <button id="surpriseBtn" class="icon-button" type="button" aria-label="随机心情" title="随机心情">↻</button>
+        </header>
+
+        <section class="hero-panel" aria-live="polite">
+          <div class="mood-orbit" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div>
+            <p id="moodKicker" class="mood-kicker">平静</p>
+            <h2 id="moodTitle">把噪音调小一点</h2>
+            <p id="moodCopy">适合慢慢整理脑子，把今天拆成几件能完成的小事。</p>
+          </div>
+        </section>
+
+        <section class="controls" aria-label="选择心情">
+          <div class="mood-grid" id="moodGrid"></div>
+
+          <div class="control-strip">
+            <label class="range-control">
+              <span>强度</span>
+              <input id="energyRange" type="range" min="0" max="100" value="58" />
+            </label>
+
+            <div class="mode-control" role="group" aria-label="动画模式">
+              <button class="mode-button active" data-mode="breathe" type="button">呼吸</button>
+              <button class="mode-button" data-mode="drift" type="button">漂浮</button>
+              <button class="mode-button" data-mode="focus" type="button">专注</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="mini-board" aria-label="今日小卡片">
+          <article>
+            <span class="card-label">当前配方</span>
+            <strong id="paletteName">薄荷雾蓝</strong>
+          </article>
+          <article>
+            <span class="card-label">一句话</span>
+            <strong id="ritualText">倒一杯水，先做最小的那一步。</strong>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
